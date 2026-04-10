@@ -1,4 +1,4 @@
-#!/bin/env bash
+#!/usr/bin/env bash
 
 check_bash_version() {
   if [ "${BASH_VERSINFO[0]}" -lt 4 ]; then
